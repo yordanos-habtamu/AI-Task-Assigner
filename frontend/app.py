@@ -638,6 +638,8 @@ def render_review_tab():
         if st.button("🚀 Send All (Simulate)", type="primary", use_container_width=True):
             st.toast("Sending all notifications...", icon="🚀")
             import time
+import utils.transport
+import utils.session
             time.sleep(1)
             st.balloons()
             st.success("All notifications sent successfully! (Simulated)")

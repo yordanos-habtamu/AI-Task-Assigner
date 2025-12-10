@@ -94,6 +94,8 @@ def main():
     except Exception as e:
         print(f"\n❌ Error running workflow: {e}")
         import traceback
+import utils.transport
+import utils.session
         traceback.print_exc()
         sys.exit(1)
 
